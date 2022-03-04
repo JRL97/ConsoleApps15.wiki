@@ -79,14 +79,14 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message & repeat | Results as expected|
 | 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message & repeat | Results as expected|
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
+1. A webpage version of this console app could be created.
+2. You must restart the app in order to do a second conversion.
+3. Rounding errors. 
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
