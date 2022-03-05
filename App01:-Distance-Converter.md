@@ -91,5 +91,5 @@ For the advanced features there should be 6 unit tests and the screen shot below
 1. A webpage version of this console app could be created.
 2. You must restart the app in order to do a second conversion.
 3. Rounding errors. 
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+4. There are limited distance types to choose from, an improvement would allows for more options. 
+5. An improvement would be including an option that allows a user to either start a second conversion or to end the application after the first conversion has been completed. 
