@@ -38,23 +38,26 @@ Only one of the the following features is required to achieve an outstanding app
 ## UML Design
 ### Activity Diagram
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+![Activity Diagram](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App01/Diagrams%20and%20Screenshots/Actitivty%20Diagram%20App01.PNG)
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
+![Class Diagram](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App01/Diagrams%20and%20Screenshots/ClassDiagram.PNG)
 
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
+![Screen Shot](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App01/Diagrams%20and%20Screenshots/Screenshot%201.PNG)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
+![Screen Shot 2](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App01/Diagrams%20and%20Screenshots/Screenshot2.PNG)
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+![Screen Shot 3](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App01/Diagrams%20and%20Screenshots/Screenshot3.PNG)
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
