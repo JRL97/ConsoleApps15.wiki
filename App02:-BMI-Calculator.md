@@ -44,9 +44,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Design
 ### UML Activity Diagram
-*The student should add an activity diagram here summarising the program activities*
+*The student should add an activity diagram here summarising the program activities*  
+![Activity Diagram](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App02/Diagrams%20and%20Screenshots/Activity%20Diagram.PNG)
 ### UML Class Diagram (10 Marks)
-*The student should add a full class diagram here*
+*The student should add a full class diagram here*  
+![Class Diagram](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App02/Diagrams%20and%20Screenshots/Class%20Diagram.PNG)
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
@@ -57,14 +59,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 *Please replace this example console screen shot*    
 
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+![Starting App](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App02/Diagrams%20and%20Screenshots/Screenshot1.PNG)      
+![Inputting Values](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App02/Diagrams%20and%20Screenshots/Screenshot2.PNG)  
+![Outputting Results](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App02/Diagrams%20and%20Screenshots/Screenshot3.PNG)  
+![BAME Message](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App02/Diagrams%20and%20Screenshots/Screenshot4.PNG)  
 
-### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
-
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+  
     
 ### BMI Chart Used
 
