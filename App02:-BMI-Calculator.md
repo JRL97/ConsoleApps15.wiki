@@ -81,8 +81,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. A web version of the app could be made.
+2. The console app only allows text output, there is no way to display a BMI chart or table. 
+3. Changes could be made to the code to allow for different subgroups such as children or pregnant women. 
+4. An extension that allows a user to return to the app selection screen could be added. At the moment the user is required to restart the app to choose again. 
+5. BMI calculators often take into consideration additional information before providing a user with their BMI. The application could be changed to include other factors such as age, regular exercise and ethnicity into the calculation. 
