@@ -73,30 +73,30 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17.23 |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 17.84 |  |
-| 03 | Normal weight min | height = 1.625, weight = 50.0 | BMI = 18 | 18.93 |  |
-| 04 | Normal Weight max | height = 1.625, weight = 65.9 | BMI = 24 | 24.96 |  |
-| 05 | Overweight min | height = 1.625, weight = 68.2 | BMI = 25 | 25.83 |  |
-| 06 | Overweight max | height = 1.625, weight = 77.3 | BMI = 29 | 29.27 |  |
-| 07 | Obese 1 min | height = 1.625, weight = 79.5 | BMI = 30 | 30.11 |  |
-| 08 | Obese 1 max | height = 1.625, weight = 90.9 | BMI = 34 | 34.42 |  |
-| 09 | Obese 2 min | height = 1.524, weight = 81.8 | BMI = 35 | 35.22 |  |
-| 10 | Obese 2 max | height = 1.524, weight = 90.9 | BMI = 39 | 39.14 |  |
-| 11 | Obese 3 min | height = 1.524, weight = 93.2 | BMI = 40 | 40.13 |  |
-| 12 | Obese 3 max | height = 1.524, weight = 97.7 | BMI = 42 | 42.07 |  |
-| 13 | Underweight min | height = 5'4", weight = 100 | BMI = 17 | 17.23 |  |
-| 14 | Underweight max | height = 5'4", weight = 105 | BMI = 18 | 17.84 |  |
-| 15 | Normal weight min | height = 5'4", weight = 110 | BMI = 18 | 18.93 |  |
-| 16 | Normal Weight max | height = 5'4", weight = 145 | BMI = 24 | 24.96 |  |
-| 17 | Overweight min | height = 5'4", weight = 150 | BMI = 25 | 25.83 |  |
-| 18 | Overweight max | height = 5'4", weight = 170 | BMI = 29 | 29.27 |  |
-| 19 | Obese 1 min | height = 5'4", weight = 175 | BMI = 30 | 30.11 |  |
-| 20 | Obese 1 max | height = 5'4", weight = 200 | BMI = 34 | 34.42 |  |
-| 21 | Obese 2 min | height = 5'0", weight = 180 | BMI = 35 | 35.22 |  |
-| 22 | Obese 2 max | height = 5'0", weight = 200 | BMI = 39 | 39.14 |  |
-| 23 | Obese 3 min | height = 5'0", weight = 205 | BMI = 40 | 40.13 |  |
-| 24 | Obese 3 max | height = 5'0", weight = 215 | BMI = 42 | 42.07 |  |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17.23 | Results are not rounded but are close to expected.  |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 17.84 | Results are not rounded but are close to expected.  |
+| 03 | Normal weight min | height = 1.625, weight = 50.0 | BMI = 18 | 18.93 | Results are not rounded but are close to expected. |
+| 04 | Normal Weight max | height = 1.625, weight = 65.9 | BMI = 24 | 24.96 | Results are not rounded but are close to expected. |
+| 05 | Overweight min | height = 1.625, weight = 68.2 | BMI = 25 | 25.83 | Results are not rounded but are close to expected. |
+| 06 | Overweight max | height = 1.625, weight = 77.3 | BMI = 29 | 29.27 | Results are not rounded but are close to expected. |
+| 07 | Obese 1 min | height = 1.625, weight = 79.5 | BMI = 30 | 30.11 | Results are not rounded but are close to expected. |
+| 08 | Obese 1 max | height = 1.625, weight = 90.9 | BMI = 34 | 34.42 | Results are not rounded but are close to expected. |
+| 09 | Obese 2 min | height = 1.524, weight = 81.8 | BMI = 35 | 35.22 | Results are not rounded but are close to expected. |
+| 10 | Obese 2 max | height = 1.524, weight = 90.9 | BMI = 39 | 39.14 | Results are not rounded but are close to expected. |
+| 11 | Obese 3 min | height = 1.524, weight = 93.2 | BMI = 40 | 40.13 | Results are not rounded but are close to expected. |
+| 12 | Obese 3 max | height = 1.524, weight = 97.7 | BMI = 42 | 42.07 | Results are not rounded but are close to expected. |
+| 13 | Underweight min | height = 5'4", weight = 100 | BMI = 17 | 17.23 | Results are not rounded but are close to expected. |
+| 14 | Underweight max | height = 5'4", weight = 105 | BMI = 18 | 17.84 | Results are not rounded but are close to expected. |
+| 15 | Normal weight min | height = 5'4", weight = 110 | BMI = 18 | 18.93 | Results are not rounded but are close to expected. |
+| 16 | Normal Weight max | height = 5'4", weight = 145 | BMI = 24 | 24.96 | Results are not rounded but are close to expected. |
+| 17 | Overweight min | height = 5'4", weight = 150 | BMI = 25 | 25.83 | Results are not rounded but are close to expected. |
+| 18 | Overweight max | height = 5'4", weight = 170 | BMI = 29 | 29.27 | Results are not rounded but are close to expected. |
+| 19 | Obese 1 min | height = 5'4", weight = 175 | BMI = 30 | 30.11 | Results are not rounded but are close to expected. |
+| 20 | Obese 1 max | height = 5'4", weight = 200 | BMI = 34 | 34.42 | Results are not rounded but are close to expected. |
+| 21 | Obese 2 min | height = 5'0", weight = 180 | BMI = 35 | 35.22 | Results are not rounded but are close to expected. |
+| 22 | Obese 2 max | height = 5'0", weight = 200 | BMI = 39 | 39.14 | Results are not rounded but are close to expected. |
+| 23 | Obese 3 min | height = 5'0", weight = 205 | BMI = 40 | 40.13 | Results are not rounded but are close to expected. |
+| 24 | Obese 3 max | height = 5'0", weight = 215 | BMI = 42 | 42.07 | Results are not rounded but are close to expected. |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
