@@ -83,7 +83,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message & repeat | Results as expected|
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Continues to calculate and displays a number | Not working as expected|
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message & repeat | Results as expected|
 
 ## Evaluation
