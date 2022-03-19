@@ -34,7 +34,9 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+![Enter Grades](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App03/Diagrams%20and%20Screenshots/Screenshot1.PNG)      
+![Statistics](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App03/Diagrams%20and%20Screenshots/Screenshot2.PNG)  
+![Overall Grades](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App03/Diagrams%20and%20Screenshots/Screenshot3.PNG)  
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
