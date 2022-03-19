@@ -39,8 +39,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. A mobile version of the app could be created. 
+2. The results could be output into a graphical image such as a pie chart. 
+3. The console app does not have a function for a user to add new students. 
+4. The console app does not allow any input of course or module information. 
+5. There is no way to go back and change only one students’ marks should the user make a mistake, the entire list must be re-entered. 
