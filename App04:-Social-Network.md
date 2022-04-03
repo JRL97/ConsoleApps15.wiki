@@ -32,9 +32,14 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
-*Just add a screen shot of the 9 features listed*
-### Black Box Testing
-*NONE*
+![Add Message Post](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams%20and%20Screenshots/Screenshot1.PNG)      
+![Add Photo Post](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams%20and%20Screenshots/Screenshot2.PNG)  
+![Add Comment to Post](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams%20and%20Screenshots/Screenshot3.PNG) 
+![Add Like to Post](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams%20and%20Screenshots/Screenshot4.PNG)      
+![Display all Posts](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams%20and%20Screenshots/Screenshot5.PNG)  
+![Display all Posts by author](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams%20and%20Screenshots/Screenshot6.PNG) 
+![Remove Post](https://github.com/JRL97/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams%20and%20Screenshots/Screenshot7.PNG) 
+  
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. A web based version of the app could be created.
