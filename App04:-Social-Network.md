@@ -38,7 +38,7 @@ The user can:-
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. A web based version of the app could be created.
-2. The ability to save posts into a database would be an improvment. 
+2. The ability to save posts into a database would be an improvement. 
 3. The use of actual images as opposed to file names in photo posts. 
 4. The user must know a posts ID in order to interact with it.
 5. Add an option to cancel out of choices without having to close the terminal window. 
